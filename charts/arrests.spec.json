@@ -1,0 +1,40 @@
+{
+  "options": {
+    "decimals": 1,
+    "heading": "Share of crimes with an arrest, the 10 most common crimes",
+    "horizontal": true,
+    "labels": [
+      "Aggravated assault",
+      "Partner assault",
+      "Felony vandalism",
+      "Burglary",
+      "Simple assault",
+      "Stolen vehicle",
+      "Petty theft",
+      "Burglary from vehicle",
+      "Identity theft",
+      "Petty theft from vehicle"
+    ],
+    "showValues": true,
+    "stat": "none",
+    "suffix": "%",
+    "theme": "light",
+    "values": [
+      [
+        22.8,
+        21.3,
+        10.4,
+        8.6,
+        6.7,
+        4.5,
+        2,
+        1.4,
+        1.3,
+        0.7
+      ]
+    ],
+    "width": 760
+  },
+  "spec": "bezel-charts/1",
+  "type": "bars"
+}

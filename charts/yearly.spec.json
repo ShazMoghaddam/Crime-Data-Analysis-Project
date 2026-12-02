@@ -1,0 +1,28 @@
+{
+  "options": {
+    "decimals": 0,
+    "heading": "Crimes recorded each year, the four full years before the switch",
+    "height": 190,
+    "labels": [
+      "2020",
+      "2021",
+      "2022",
+      "2023"
+    ],
+    "showValues": true,
+    "stat": "none",
+    "suffix": "k",
+    "theme": "light",
+    "values": [
+      [
+        199.8,
+        209.9,
+        235.3,
+        232.3
+      ]
+    ],
+    "width": 760
+  },
+  "spec": "bezel-charts/1",
+  "type": "bars"
+}
