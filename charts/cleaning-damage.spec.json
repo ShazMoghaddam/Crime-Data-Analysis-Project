@@ -1,0 +1,45 @@
+{
+  "options": {
+    "color": [
+      "#6E70F0",
+      "#D99A0E"
+    ],
+    "decimals": 1,
+    "heading": "Crimes on record, thousands, 2020 to 2024",
+    "height": 230,
+    "labels": [
+      "Stolen vehicle",
+      "Simple assault",
+      "Burglary from car",
+      "Identity theft",
+      "Petty theft from car"
+    ],
+    "series": [
+      "Every record",
+      "After the first version's cleaning"
+    ],
+    "showValues": true,
+    "stat": "none",
+    "suffix": "k",
+    "theme": "light",
+    "values": [
+      [
+        115.2,
+        74.8,
+        63.5,
+        62.5,
+        41.3
+      ],
+      [
+        0.5,
+        74.7,
+        63.4,
+        60.3,
+        16.9
+      ]
+    ],
+    "width": 760
+  },
+  "spec": "bezel-charts/1",
+  "type": "bars"
+}

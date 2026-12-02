@@ -1,0 +1,25 @@
+{
+  "options": {
+    "decimals": 0,
+    "delta": "none",
+    "heading": "Stolen vehicles, 2023",
+    "height": 86,
+    "labels": [
+      "2020",
+      "2021",
+      "2022",
+      "2023"
+    ],
+    "straight": true,
+    "theme": "light",
+    "values": [
+      20772,
+      23685,
+      24746,
+      24471
+    ],
+    "width": 270
+  },
+  "spec": "bezel-charts/1",
+  "type": "spark"
+}

@@ -1,0 +1,28 @@
+{
+  "options": {
+    "decimals": 1,
+    "heading": "How often each method names the exact crime type, 2023 crimes",
+    "horizontal": true,
+    "labels": [
+      "Always guess the most common",
+      "When only",
+      "When and police area",
+      "When, area and type of place"
+    ],
+    "showValues": true,
+    "stat": "none",
+    "suffix": "%",
+    "theme": "light",
+    "values": [
+      [
+        10.6,
+        12.1,
+        12.9,
+        28.2
+      ]
+    ],
+    "width": 760
+  },
+  "spec": "bezel-charts/1",
+  "type": "bars"
+}

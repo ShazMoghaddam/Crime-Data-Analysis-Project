@@ -1,0 +1,16 @@
+{
+  "options": {
+    "heading": "Arrests",
+    "labels": [
+      "led to an arrest"
+    ],
+    "suffix": "%",
+    "theme": "light",
+    "values": [
+      9.4
+    ],
+    "width": 270
+  },
+  "spec": "bezel-charts/1",
+  "type": "gauge"
+}

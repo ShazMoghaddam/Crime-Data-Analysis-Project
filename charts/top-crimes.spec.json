@@ -1,0 +1,40 @@
+{
+  "options": {
+    "decimals": 0,
+    "heading": "The 10 most common crimes, January 2020 to March 2024, thousands",
+    "horizontal": true,
+    "labels": [
+      "Stolen vehicle",
+      "Simple assault",
+      "Identity theft",
+      "Burglary from vehicle",
+      "Burglary",
+      "Felony vandalism",
+      "Aggravated assault",
+      "Petty theft",
+      "Partner assault",
+      "Petty theft from vehicle"
+    ],
+    "showValues": true,
+    "stat": "none",
+    "suffix": "k",
+    "theme": "light",
+    "values": [
+      [
+        98.098,
+        72.514,
+        58.061,
+        56.442,
+        56.099,
+        55.533,
+        51.924,
+        46.853,
+        45.411,
+        35.304
+      ]
+    ],
+    "width": 760
+  },
+  "spec": "bezel-charts/1",
+  "type": "bars"
+}

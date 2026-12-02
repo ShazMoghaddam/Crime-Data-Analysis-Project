@@ -1,0 +1,62 @@
+{
+  "options": {
+    "decimals": 0,
+    "heading": "Crimes by police area, January 2020 to March 2024, thousands. Not adjusted for population",
+    "horizontal": true,
+    "labels": [
+      "Central",
+      "77th Street",
+      "Pacific",
+      "Southwest",
+      "Hollywood",
+      "Olympic",
+      "Southeast",
+      "N Hollywood",
+      "Newton",
+      "Wilshire",
+      "Rampart",
+      "West LA",
+      "Northeast",
+      "Van Nuys",
+      "West Valley",
+      "Harbor",
+      "Devonshire",
+      "Topanga",
+      "Mission",
+      "Hollenbeck",
+      "Foothill"
+    ],
+    "showValues": true,
+    "stat": "none",
+    "suffix": "k",
+    "theme": "light",
+    "values": [
+      [
+        62.462,
+        57.212,
+        53.571,
+        51.555,
+        48.271,
+        46.361,
+        46.17,
+        46.038,
+        45.722,
+        44.014,
+        43.203,
+        42.088,
+        39.437,
+        38.815,
+        38.565,
+        37.743,
+        37.621,
+        37.505,
+        36.487,
+        34.252,
+        30.364
+      ]
+    ],
+    "width": 760
+  },
+  "spec": "bezel-charts/1",
+  "type": "bars"
+}
